@@ -1,0 +1,54 @@
+{
+    "chunks": [
+        {
+            "chunk_id": 1,
+            "audio_file": "v10.mp3",
+            "start": 0.0,
+            "end": 30.0,
+            "text": "HTML is used to create the basic structure of a webpage. It defines different elements such as headings, paragraphs, links, images, lists, and tables."
+        },
+        {
+            "chunk_id": 2,
+            "audio_file": "v10.mp3",
+            "start": 30.0,
+            "end": 60.0,
+            "text": "A webpage is made up of different HTML elements. These elements are written using tags, and tags tell the browser how different pieces of content should be structured."
+        },
+        {
+            "chunk_id": 3,
+            "audio_file": "v10.mp3",
+            "start": 60.0,
+            "end": 90.0,
+            "text": "The basic HTML document contains a doctype declaration, an html element, a head section, and a body section. The body contains the content that is displayed on the webpage."
+        },
+        {
+            "chunk_id": 4,
+            "audio_file": "v10.mp3",
+            "start": 90.0,
+            "end": 120.0,
+            "text": "Headings are used to define titles and subtitles on a webpage. HTML provides heading levels from h1 to h6, where h1 represents the most important heading."
+        },
+        {
+            "chunk_id": 5,
+            "audio_file": "v10.mp3",
+            "start": 120.0,
+            "end": 150.0,
+            "text": "Paragraphs are created using the p tag. Links are created using the anchor tag and the href attribute, which specifies the destination of the link."
+        },
+        {
+            "chunk_id": 6,
+            "audio_file": "v10.mp3",
+            "start": 150.0,
+            "end": 180.0,
+            "text": "Images can be added using the img tag. HTML also provides ordered and unordered lists for displaying multiple items in a structured way."
+        },
+        {
+            "chunk_id": 7,
+            "audio_file": "v10.mp3",
+            "start": 180.0,
+            "end": 210.0,
+            "text": "These HTML elements together provide the structure of a webpage. CSS can then be used to style these elements and improve the appearance of the webpage."
+        }
+    ],
+    "full_text": "HTML is used to create the basic structure of a webpage. It defines different elements such as headings, paragraphs, links, images, lists, and tables. A webpage is made up of different HTML elements. These elements are written using tags, and tags tell the browser how different pieces of content should be structured. The basic HTML document contains a doctype declaration, an html element, a head section, and a body section. The body contains the content that is displayed on the webpage. Headings are used to define titles and subtitles on a webpage. HTML provides heading levels from h1 to h6, where h1 represents the most important heading. Paragraphs are created using the p tag. Links are created using the anchor tag and the href attribute, which specifies the destination of the link. Images can be added using the img tag. HTML also provides ordered and unordered lists for displaying multiple items in a structured way. These HTML elements together provide the structure of a webpage. CSS can then be used to style these elements and improve the appearance of the webpage."
+}
